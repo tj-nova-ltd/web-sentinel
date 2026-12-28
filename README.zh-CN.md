@@ -2,12 +2,12 @@
 
 <p align="center"><b>一份可审计的策略，统一管 AI 爬虫、恶意请求、刷量和安全头，在 Node、Next.js、Cloudflare Workers、Nginx 上判得一模一样。先观察、后拦截，每个判定都带原因码。</b></p>
 
-<p align="center"><a href="https://github.com/tj-nova-labs/web-sentinel/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-labs/web-sentinel/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
+<p align="center"><a href="https://github.com/tj-nova-ltd/web-sentinel/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-ltd/web-sentinel/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
 
 ## 上手
 
 ```bash
-npm install github:tj-nova-labs/web-sentinel
+npm install github:tj-nova-ltd/web-sentinel
 npx --no-install web-sentinel simulate        # 不起服务，直接看策略对几类请求怎么判
 ```
 

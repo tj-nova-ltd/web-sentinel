@@ -2,14 +2,14 @@
 
 <p align="center"><b>One auditable policy for AI crawlers, hostile requests, rate abuse and security headers, enforced the same way on Node, Next.js, Cloudflare Workers and Nginx. Observe first, enforce later; every verdict carries a reason code.</b></p>
 
-<p align="center"><a href="https://github.com/tj-nova-labs/web-sentinel/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-labs/web-sentinel/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
+<p align="center"><a href="https://github.com/tj-nova-ltd/web-sentinel/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-ltd/web-sentinel/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
 
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#policy">Policy</a> · <a href="#adapters">Adapters</a> · <a href="#how-it-compares">Compare</a> · <a href="#faq">FAQ</a> · <a href="README.zh-CN.md">中文</a></p>
 
 ## Quick start
 
 ```bash
-npm install github:tj-nova-labs/web-sentinel
+npm install github:tj-nova-ltd/web-sentinel
 ```
 
 ```js

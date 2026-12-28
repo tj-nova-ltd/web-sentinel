@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tj-nova-labs/web-sentinel.git"
+    "url": "git+https://github.com/tj-nova-ltd/web-sentinel.git"
   },
-  "homepage": "https://github.com/tj-nova-labs/web-sentinel#readme",
+  "homepage": "https://github.com/tj-nova-ltd/web-sentinel#readme",
   "bugs": {
-    "url": "https://github.com/tj-nova-labs/web-sentinel/issues"
+    "url": "https://github.com/tj-nova-ltd/web-sentinel/issues"
   },
   "keywords": [
     "ai-crawlers",
